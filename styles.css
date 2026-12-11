@@ -121,3 +121,44 @@ main { padding-bottom: 2.5rem; }
   .card, .content-panel, .placeholder { break-inside: avoid; box-shadow: none; }
   a { color: #000; text-decoration: underline; }
 }
+
+/* Final project refinements */
+.eyebrow{font-size:.76rem;letter-spacing:.13em;font-weight:800;color:var(--teal);margin:0 0 .55rem}
+.hero{position:relative;overflow:hidden;min-height:320px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.hero>p,.hero>h2,.hero>a{position:relative;z-index:1}
+.hero>p:not(.eyebrow){max-width:610px}
+.hero-art{position:absolute;right:7%;top:50%;transform:translateY(-50%);width:220px;height:220px;display:grid;place-items:center}
+.shield{z-index:1;width:108px;height:126px;display:grid;place-items:center;clip-path:polygon(50% 0,92% 15%,88% 67%,50% 100%,12% 67%,8% 15%);background:linear-gradient(145deg,#48c6b7,#1b8e91);color:white;font-size:3.6rem;font-weight:bold;box-shadow:0 15px 35px #071b2b55}
+.orbit{position:absolute;border:1px solid #a7e3df66;border-radius:50%;width:185px;height:185px}
+.orbit-two{width:220px;height:220px;transform:rotate(35deg) scaleY(.55)}
+.art-dot{position:absolute;width:12px;height:12px;border-radius:50%;background:#f4c27a}
+.dot-one{top:20px;right:25px}.dot-two{bottom:24px;left:24px;background:#9de3d8}
+.card{box-shadow:0 5px 18px #102a4309;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 25px #102a4315}
+.card h3{margin-bottom:.45rem}.card p{margin-top:.35rem}
+.card a,.text-link{font-weight:700;text-decoration:none}.card a:hover,.text-link:hover{text-decoration:underline}
+.card h4,.content-panel h4{color:var(--navy);margin:.9rem 0 .35rem}
+.card ul,.content-panel ul,.content-panel ol{padding-left:1.25rem}
+.card li,.content-panel li{margin:.35rem 0}
+.tag,.number-label{display:inline-block;color:var(--blue);font-size:.72rem;letter-spacing:.08em;font-weight:800;margin-bottom:.55rem}
+.tip{padding:.7rem .85rem;background:var(--pale);border-radius:8px}
+.check-list{list-style:none;padding-left:0!important}
+.check-list li{position:relative;padding-left:1.7rem}
+.check-list li:before{content:"✓";position:absolute;left:0;color:#168579;font-weight:800}
+.checklist-panel{align-self:start;position:sticky;top:1rem}
+.mini-callout{margin-top:1.2rem;padding:1rem;background:#f2f7fa;border-radius:8px;font-size:.92rem}
+.device-banner{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:1.5rem 2rem;border-radius:14px;background:var(--navy);color:white}
+.device-banner h3{font-size:1.5rem;margin:.2rem 0}.device-banner p{max-width:650px}
+.device-banner .eyebrow{color:#80d5c9}
+.device-symbol{flex:0 0 120px;height:120px;border:2px solid #66c8bd;border-radius:28px;display:grid;place-items:center;font-size:4rem;color:#8ce0d5;position:relative}
+.device-symbol span{position:absolute;right:-8px;bottom:-8px;background:var(--teal);border:4px solid var(--navy);border-radius:50%;width:42px;height:42px;display:grid;place-items:center;color:white;font-size:1.2rem}
+.routine-list li{padding:.35rem 0}
+.resource-item{padding:1rem 0;border-bottom:1px solid var(--line)}
+.resource-item:last-child{border-bottom:0}.resource-item h4{margin:.1rem 0}.resource-item p{margin:.35rem 0}
+.resource-item a{color:var(--blue)}
+.project-facts{margin-top:1.5rem;border-top:1px solid var(--line)}
+.project-facts p{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding:.55rem 0;margin:0}
+.project-facts span{color:var(--muted);text-align:right}
+@media(max-width:760px){.hero-art{opacity:.22;right:-25px}.hero>*:not(.hero-art){z-index:1}.checklist-panel{position:static}.device-banner{padding:1.2rem;gap:1rem}.device-symbol{flex-basis:85px;height:85px;font-size:3rem}}
+@media(max-width:520px){.hero{min-height:300px}.hero-art{right:-65px;transform:translateY(-50%) scale(.8)}.page-intro h2{font-size:1.8rem}.device-symbol{display:none}.project-facts p{display:block}.project-facts span{display:block;text-align:left}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}.card:hover{transform:none}}
